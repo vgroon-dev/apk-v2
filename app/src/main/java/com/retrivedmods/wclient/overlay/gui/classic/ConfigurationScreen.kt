@@ -1,6 +1,7 @@
 package com.retrivedmods.wclient.overlay.gui.classic
 
 import com.retrivedmods.wclient.util.Lang
+import com.retrivedmods.wclient.util.UiColors
 
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
