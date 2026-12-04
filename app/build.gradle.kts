@@ -61,7 +61,7 @@ android {
         debug {
             isMinifyEnabled = false
             isDebuggable = true
-            signingConfig = signingConfigs.getByName("shared")
+            signingConfig = signingConfigs.getByName("debug")
         }
         release {
             // Release "rapido": NO depurable (el build debug corre con el JIT/AOT de ART limitado y con las
@@ -74,7 +74,7 @@ android {
                 "proguard-rules.pro"
             )
             isDebuggable = false
-            signingConfig = signingConfigs.getByName("shared")
+            signingConfig = signingConfigs.getByName("debug")
         }
     }
     compileOptions {
