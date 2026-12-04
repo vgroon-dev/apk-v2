@@ -3,6 +3,7 @@ package com.retrivedmods.wclient.overlay.gui.classic
 import android.view.Gravity
 import android.view.WindowManager
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.togetherWith
 import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.ExitTransition
 import androidx.compose.animation.ExperimentalAnimationApi

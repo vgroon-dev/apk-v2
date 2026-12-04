@@ -17,7 +17,7 @@ abstract class ChatRewriteBase(name: String) : Module(name, ModuleCategory.Misc)
         if (packet.type != TextPacket.Type.CHAT) return
         val msg = packet.message ?: return
         if (msg.isBlank() || msg.startsWith("/") || msg.startsWith(".") || msg.startsWith("!")) return
-        val out = rewrite(msg)
+        val out = rewrite(msg.toString())
         if (out == msg) return
         // El relay reenvia los bytes originales: se manda un paquete nuevo y se descarta el original.
         val copy = TextPacket()
